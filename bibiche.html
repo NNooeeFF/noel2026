@@ -1,10 +1,69 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Écouter le fichier audio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 60px 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 30px;
+            color: #333;
+            margin-bottom: 35px;
+        }
+
+        audio {
+            width: 100%;
+            max-width: 600px;
+        }
+
+        .references {
+            margin-top: 30px;
+            color: #555;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .references h3 {
+            font-size: 17px;
+            color: #333;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+
 <body>
-	<div style="text-align:center;width: 300px;margin: 0 auto">
-		<audio controls autoplay>
-  			<source src="noel_Bibiche.mp3" type="audio/mpeg"> Your browser does not support the audio element.
-		</audio>
-	</div>
+
+    <div class="container">
+
+        <h1>Bibich' remix</h1>
+
+        <audio controls>
+            <source src="bibiche.mp3" type="audio/mpeg">
+            Votre navigateur ne supporte pas la lecture audio.
+        </audio>
+
+        <div class="references">
+            <h3>Références des sources musicales :</h3>
+            <p>
+                - « Ma biche » de Frank Alamo, 1963<br>
+                - « Tout baigne dans l'huile » par Jean Lefebvre et Bruna, 1981
+            </p>
+        </div>
+
+    </div>
+
 </body>
 </html>
